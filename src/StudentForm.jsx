@@ -94,8 +94,10 @@ const StudentForm = () => {
           Clear
         </button>
       </form>
-      {students.length > 0 && (
+      {students.length > 0 ? (
         <StudentList students={students} onDelete={handleDelete} />
+      ) : (
+        <p>No students added yet.</p>
       )}
     </div>
   );
