@@ -51,6 +51,7 @@ const StudentForm = () => {
             name="name"
             value={std_data.name}
             onChange={handleStudentData}
+            placeholder="eg. MS Dhoni"
           />
         </div>
 
@@ -61,6 +62,7 @@ const StudentForm = () => {
             name="age"
             value={std_data.age}
             onChange={handleStudentData}
+            placeholder="eg. 14"
           />
         </div>
 
